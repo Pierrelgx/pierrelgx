@@ -5,7 +5,7 @@
 - **LinkedIn** : [Mon Profil](https://www.linkedin.com/in/pierre-legoux47/)
 - **Malt** : [@pierre_legoux](https://www.malt.fr/profile/pierrelegoux1)
 
----
+--- 
 
 ## 🛠️ Technologies & Compétences
 
