@@ -5,7 +5,7 @@
 - **LinkedIn** : [Mon Profil](https://www.linkedin.com/in/pierre-legoux47/)
 - **Malt** : [@pierre_legoux](https://www.malt.fr/profile/pierrelegoux1)
 
---- 
+---
 
 ## 🛠️ Technologies & Compétences
 
@@ -19,11 +19,16 @@
 
 ---
 
+## 📅 Aujourd'hui
 
-## 💡 Citation du jour
-
-> Il y a deux types de langages de programmation : ceux dont tout le monde se plaint et ceux que personne n'utilise.
+Nous sommes le **dimanche 20 décembre 2026**.
 
 ---
 
-hééé zééé parti zéééééé partiiiiiish
+## 💡 Citation du jour
+
+> Il n'y a pas de bug, seulement des fonctionnalités non documentées.
+
+---
+
+*README mis à jour automatiquement tous les jours* ✨
