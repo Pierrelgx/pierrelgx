@@ -21,7 +21,7 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **mardi 22 décembre 2026**.
+Nous sommes le **mercredi 23 décembre 2026**.
 
 ---
 
