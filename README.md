@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **mercredi 23 décembre 2026**.
+Nous sommes le **jeudi 24 décembre 2026**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Le code est comme l'humour. Quand on doit l'expliquer, c'est qu'il est mauvais.
+> Coder tard le soir : où les bugs deviennent des fonctionnalités.
 
 ---
 
