@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **vendredi 25 décembre 2026**.
+Nous sommes le **samedi 26 décembre 2026**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Coder tard le soir : où les bugs deviennent des fonctionnalités.
+> Le code parfait n'existe pas, mais le code qui fonctionne si.
 
 ---
 
