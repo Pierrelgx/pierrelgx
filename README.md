@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **samedi 26 décembre 2026**.
+Nous sommes le **dimanche 27 décembre 2026**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Le code parfait n'existe pas, mais le code qui fonctionne si.
+> Pourquoi faire simple quand on peut faire compliqué ?
 
 ---
 
