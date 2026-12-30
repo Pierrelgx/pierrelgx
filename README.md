@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **mardi 29 décembre 2026**.
+Nous sommes le **mercredi 30 décembre 2026**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Code toujours comme si la personne qui maintiendra ton code était un psychopathe violent qui sait où tu habites.
+> Le café transforme le code en fonctionnalités.
 
 ---
 
