@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **mercredi 30 décembre 2026**.
+Nous sommes le **jeudi 31 décembre 2026**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Le café transforme le code en fonctionnalités.
+> Je ne suis pas paresseux, j'automatise juste ma procrastination.
 
 ---
 
