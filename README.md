@@ -21,13 +21,13 @@
 
 ## 📅 Aujourd'hui
 
-Nous sommes le **vendredi 1 janvier 2027**.
+Nous sommes le **samedi 2 janvier 2027**.
 
 ---
 
 ## 💡 Citation du jour
 
-> Le seul endroit où 'succès' vient avant 'travail', c'est dans le dictionnaire.
+> Le développement web : où tout est cassé, mais d'une manière différente chaque jour.
 
 ---
 
